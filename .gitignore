@@ -1,0 +1,13 @@
+# Raw and household-level derived data
+household_spending_data/
+household_spending_data*.zip
+household_spending_run_results*.zip
+household_spending_results*.zip
+*.csv.zip
+*.parquet
+.ipynb_checkpoints/
+__pycache__/
+.venv/
+.env
+.env.*
+.DS_Store
