@@ -1,0 +1,5 @@
+# Verified aggregate results
+
+These files come from the fully executed integrated Colab run, not from a new run of the cleared public notebook. The tables document original development results, revised three-origin metrics, feature/component ablations, paired bootstrap comparisons, regression diagnostics, interval coverage, spending-quartile performance, gate weights, SHAP attribution summaries and LIME fidelity. `run_environment.json` records the execution environment. `reproduction_comparison.csv` and `window_feature_verification.csv` compare with the earlier archived run using private reference files. No household-level prediction tables, explanation sample identifiers, raw transactions or saved notebook outputs are included.
+
+`revised_core_summary.csv` has two header levels (metric and statistic). Report arithmetic means of the three origin-specific metrics; standard deviations across origins are descriptive, not standard errors. The original A/B/C experiment has a different evaluation design and should not be pooled with the revised comparison.

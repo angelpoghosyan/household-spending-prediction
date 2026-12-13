@@ -1,0 +1,6 @@
+table,rows,columns,missing_cells,exact_duplicate_rows
+transactions,2595732,12,0,0
+products,92353,7,0,0
+campaign_assignments,7208,3,0,0
+campaign_dates,30,4,0,0
+redemptions,2318,4,0,0
