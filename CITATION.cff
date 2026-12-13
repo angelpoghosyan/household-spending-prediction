@@ -1,8 +1,23 @@
 cff-version: 1.2.0
-message: "If you use this implementation, please cite the research and repository."
-title: "The Anatomy of Future Revenue: Adaptive Machine Learning for Household Spending Prediction"
+message: If you use this implementation, please cite the associated research preprint.
+title: 'The Anatomy of Future Revenue: Adaptive Machine Learning for Household Spending
+  Prediction'
 type: software
 authors:
+- family-names: Ganichev
+  given-names: Aleksandr
+- family-names: Momin
+  given-names: Huba Afreen
+- family-names: Poghosyan
+  given-names: Angela
+- family-names: Wiragusti
+  given-names: Pranaufar
+repository-code: https://github.com/angelpoghosyan/household-spending-prediction
+preferred-citation:
+  type: generic
+  title: 'The Anatomy of Future Revenue: Adaptive Machine Learning for Household Spending
+    Prediction'
+  authors:
   - family-names: Ganichev
     given-names: Aleksandr
   - family-names: Momin
@@ -11,4 +26,8 @@ authors:
     given-names: Angela
   - family-names: Wiragusti
     given-names: Pranaufar
-repository-code: "https://github.com/angelpoghosyan/household-spending-prediction"
+  year: 2026
+  doi: 10.5281/zenodo.25157984
+  url: https://doi.org/10.5281/zenodo.25157984
+  publisher:
+    name: Zenodo
